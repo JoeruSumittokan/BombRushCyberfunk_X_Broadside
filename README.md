@@ -3,6 +3,7 @@
 This package brings **Broadside MAF (Metaverse Action Figures)** into *Bomb Rush Cyberfunk*!  
 All characters are based on **CC0 models** provided by the community and have been specifically adapted to be fully playable in-game. Watch the [**preview**](https://youtu.be/n6h4D9FPCpQ) here! 
 
+![Character Preview](characterpreview.jpeg)
 
 ### Support me here:
 

@@ -26,7 +26,6 @@ To install BepInEx:
 
 ### Installing the Plugin
 
-
 #### Manual Install
 
 1. Download the [plugin](https://github.com/LunaCapra/CrewBoom/releases/download/v3.2.5/plugin.zip).
@@ -42,7 +41,6 @@ To install BepInEx:
    `BepInEx/config/CrewBoom/`
 2. Copy the character files (`.cbb` and `.json`) into the `CrewBoom` folder.
 
----
 
 ## Troubleshooting
 
@@ -63,7 +61,6 @@ To install BepInEx:
 
 - During the story of Bomb Rush Cyberfunk, a certain character's 3D model changes as the story progresses. However, due to the use of CC0 character skins, the model may not accurately reflect the character's later appearance. This can lead to some confusion.
 
----
 
 ## 📢 Credits
 
@@ -86,7 +83,6 @@ What started as a fun experiment has turned into a full-blown creative outlet an
 
 I’m beyond grateful for the energy you bring into my life.
   
----
 
 ## 📝 License
 
